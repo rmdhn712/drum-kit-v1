@@ -6,8 +6,6 @@ Proyek drum elektrik DIY ekonomis berbasis mikrokontroler **ESP32 DevKit V1** da
 
 ## 1. Struktur File Proyek
 
-Pastikan kedua file berada dalam satu folder bernama **`DIY_ESP32_Drum`** agar dapat langsung dibuka oleh Arduino IDE:
-
 ```text
 DIY_ESP32_Drum/
 ├── DIY_ESP32_Drum.ino   # Firmware utama ESP32 (BLE MIDI & Serial MIDI)
